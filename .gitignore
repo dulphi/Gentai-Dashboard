@@ -1,0 +1,13 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/Gentai-Dashboard.slnx/config/applicationhost.config
+/.vs/Gentai-Dashboard.slnx/FileContentIndex/0f750d9a-c086-4fd5-b02b-30c314dacdb6.vsidx
+/.vs/Gentai-Dashboard.slnx/v18/.wsuo
+/.vs/Gentai-Dashboard.slnx/v18/DocumentLayout.json
+/.vs/Gentai-Dashboard.slnx/FileContentIndex/454f4523-057e-4a4d-abe3-546323cac765.vsidx
+/.vs/slnx.sqlite
+/.vs/VSWorkspaceState.json
+/.vs/Gentai-Dashboard.slnx/FileContentIndex/0c728992-85f4-486c-99ca-fc38245d0611.vsidx
+/.vs/Gentai-Dashboard.slnx/FileContentIndex
