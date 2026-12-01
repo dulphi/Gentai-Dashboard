@@ -182,7 +182,7 @@ Then close the server window and run `start.bat` again. Your `config.json` and `
 
 ## Running next to the WattCycle dashboard
 
-This project is a sibling of [WattCycle Battery Monitor](https://github.com/<your-user>/WattCycle-Dashboard), and both can run on the same PC at once:
+This project is a sibling of [WattCycle Battery Monitor](https://github.com/dulphi/WattCycle-Dashboard), and both can run on the same PC at once:
 
 | | WattCycle | Gentai |
 | --- | --- | --- |
