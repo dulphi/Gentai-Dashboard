@@ -88,7 +88,7 @@ node --version
 With Git:
 
 ```powershell
-git clone https://github.com/<your-user>/Gentai-Dashboard.git
+git clone https://github.com/dulphi/Gentai-Dashboard.git
 cd Gentai-Dashboard
 ```
 
