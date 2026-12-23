@@ -312,3 +312,5 @@ Open **Bluetooth log (raw frames)** at the bottom of the dashboard to see every 
 The Bluetooth protocols follow the `humsienk_bms` and `jbd_bms` plugins of [aiobmsble](https://github.com/patman15/aiobmsble) (Apache-2.0) and its HumsiENK protocol notes. aiobmsble is used by the Home Assistant [BMS_BLE](https://github.com/patman15/BMS_BLE-HA) integration.
 
 Not affiliated with or endorsed by Gentai Power, HumsiENK or Jiabaida (JBD).
+
+For android version checkout -> https://github.com/dulphi/Gentai-Battery-Monitoring-APK
